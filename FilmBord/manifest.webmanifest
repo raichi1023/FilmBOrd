@@ -1,0 +1,16 @@
+{
+  "name": "FilmBoard 自主映画ボード",
+  "short_name": "FilmBoard",
+  "description": "キャスト・小道具・衣装・ロケハンを一枚のボードで管理",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f0e8",
+  "theme_color": "#b53a2e",
+  "lang": "ja",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
